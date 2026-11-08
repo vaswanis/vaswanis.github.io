@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Sharan Vaswani — Assistant Professor at Simon Fraser University. Research in sequential decision-making, reinforcement learning, and stochastic optimization."><title>Example Post: Notes on Stochastic Optimization | Sharan Vaswani</title><link rel="stylesheet" href="../redesign.css"></head><body><a class="skip" href="#main">Skip to content</a><header><div class="header-inner"><nav aria-label="Main navigation"><a href="../index.html">About</a><a href="../publications.html">Publications</a><a href="../team.html">Team</a><a href="../teaching.html">Teaching</a><a href="../join_team.html">Join Team?</a><a class="cv" href="../Sharan_Vaswani_CV.pdf">CV</a></nav></div></header><main id="main"><article class="page ">
+    <p><a href="../blog.html">Back to Blog</a></p>
+    <h1>Example Post: Notes on Stochastic Optimization</h1>
+    <p class="post-date">February 16, 2026</p>
+    <p>This is an example blog post written in Markdown.</p>
+<h2>Problem setup</h2>
+<p>We minimize an empirical objective:</p>
+<p>$$
+f(x) = \frac{1}{n}\sum_{i=1}^{n} f_i(x).
+$$</p>
+<p>At each step, we sample an index $i_t$ and apply:</p>
+<p>$$
+x_{t+1} = x_t - \eta_t \nabla f_{i_t}(x_t).
+$$</p>
+<h2>Why this is useful</h2>
+<ul>
+<li>The update is cheap per iteration.</li>
+<li>It scales well to large datasets.</li>
+<li>It is often the practical default for modern ML.</li>
+</ul>
+<h2>Example figure</h2>
+<p>You can commit figures in the repo and reference them directly:</p>
+<p><span>Optimization illustration (image unavailable in the original site)</span></p>
+<h2>Closing remark</h2>
+<p>For smooth objectives, a common step-size schedule is $\eta_t = \eta_0 / \sqrt{t+1}$.</p>
+  </article></main><script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [["$", "$"], ["\\(", "\\)"]],
+        displayMath: [["$$", "$$"], ["\\[", "\\]"]]
+      },
+      options: {
+        skipHtmlTags: ["script", "noscript", "style", "textarea", "pre", "code"]
+      }
+    };
+  </script><script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" defer></script><button class="back-top" type="button" hidden aria-label="Back to top">↑</button><script src="../site.js?v=2" defer></script></body></html>

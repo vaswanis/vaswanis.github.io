@@ -1,0 +1,102 @@
+
+:root{--ink:#253f54;--text:#333d44;--muted:#627079;--line:#dce1e4;--link:#246385;--accent:#9c353a;--paper:#fff}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--text);font:15.4px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}a:hover{color:var(--accent)}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--link);outline-offset:4px}header{border-top:3px solid var(--accent);border-bottom:1px solid var(--line)}.header-inner{max-width:1100px;padding:22px 36px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{color:var(--ink);font:600 22px Georgia,serif;text-decoration:none;white-space:nowrap}.brand span{display:block;font:9.9px/2.6 -apple-system,sans-serif;letter-spacing:1.3px;color:var(--muted)}nav{display:flex;gap:23px;flex-wrap:wrap;align-items:center}nav a{font-size:13.2px;text-decoration:none;white-space:nowrap}nav a[aria-current]{color:var(--accent);text-decoration:underline;text-underline-offset:7px}nav .cv{border-left:1px solid var(--line);padding-left:19px}main{max-width:1040px;padding:0 36px;margin:auto}h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.25;color:var(--ink)}h1{font-size:39.6px;letter-spacing:-.6px;margin:0 0 24px}h2{font-size:26.4px;margin:0 0 20px}h3{font-size:22px;margin:0 0 16px}p{margin:0 0 20px}img{max-width:100%;height:auto}.faculty-profile{display:grid;grid-template-columns:180px 1fr;gap:38px;padding:46px 0 34px;border-bottom:1px solid var(--line);align-items:start}.faculty-portrait{width:180px;height:180px;object-fit:cover;margin-top:4px}.faculty-profile h1{margin:0 0 12px;font-size:39.6px}.affiliation{font-size:15.4px;line-height:1.7;margin-bottom:20px}.affiliation a{text-decoration:none}.faculty-profile p:not(.affiliation):not(.profile-links){max-width:730px}.profile-links{display:flex;gap:22px;flex-wrap:wrap;font-size:14.3px;margin:22px 0 0}.home-columns{display:grid;grid-template-columns:2.2fr 1fr;gap:50px;padding:34px 0 55px}.home-columns article p{margin-bottom:22px}aside{border-left:1px solid var(--line);padding-left:28px}aside h2{font-size:24.2px}.contact{font-size:14.3px;line-height:1.9}.contact b{display:inline-block;margin-top:10px}.copy-email{font:12.1px -apple-system,sans-serif;background:#f5f7f8;border:1px solid #ccd5da;color:var(--ink);padding:6px 10px;margin:0 0 12px;cursor:pointer}.copy-email:hover{background:#eaf0f4}.copy-status:not(.sr-only){display:block;font-size:13.2px;margin-bottom:12px}.join{border-top:1px solid var(--line);padding-top:22px;margin-top:25px;font-size:14.3px}.join h3{font-size:22px}.eyebrow{font-size:11px;letter-spacing:1px;color:var(--muted);margin:0 0 12px}.page{padding:38px 0 65px;max-width:900px;margin:auto;min-height:65vh}.page-intro{font-size:15.4px;color:var(--muted);margin:0 0 28px}.page h1:not(:first-child){font-size:29.7px;margin-top:35px}.year{font-size:25.3px;padding-top:25px;border-top:1px solid var(--line);margin-top:32px;margin-bottom:20px;color:var(--accent)}.year b{font-weight:400}.publication{font-size:14.3px;line-height:1.75;margin:0 0 10px}.publication:first-line{font:19.8px/1.7 Georgia,serif;color:var(--ink)}.publication a{font-size:13.2px}.publication-entry{padding-bottom:18px;margin-bottom:20px;border-bottom:1px solid var(--line)}.abstract summary{display:inline-flex;align-items:center;gap:12px;list-style:none;cursor:pointer;border:1px solid #c6d2d9;padding:4px 10px;color:var(--link);font-size:12.65px;line-height:1.8;min-height:32px;background:#f7f9fa}.abstract summary::-webkit-details-marker{display:none}.abstract summary:hover{background:#edf2f5}.abstract .when-open,.abstract[open] .when-closed{display:none}.abstract[open] .when-open{display:inline}.abstract-icon{font-size:16.5px;line-height:1}.abstract[open] .abstract-icon{transform:rotate(45deg)}.abstract-content{margin-top:12px;padding:15px 20px;border-left:2px solid #8da6b6;background:#f4f7f9;overflow-wrap:anywhere}.abstract-content p{font-size:14.3px;line-height:1.75;margin:0 0 10px}.abstract-source{font-size:12.1px;color:var(--muted)}.abstract-content mjx-container{max-width:100%;overflow-x:auto;overflow-y:hidden}.publication-tools{padding:17px 18px;background:#f4f6f7;border:1px solid var(--line);margin:0 0 28px}.filter-fields{display:flex;gap:14px;align-items:flex-end}.filter-fields label{display:flex;flex-direction:column;gap:5px;font-size:12.1px;color:var(--ink)}.filter-fields label:first-child{flex:1}.filter-fields input,.filter-fields select{font:14.3px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--text);background:white;border:1px solid #c6d0d6;padding:8px 10px;min-height:38px;width:100%}.filter-fields select{min-width:125px}.filter-fields button{font:13.2px -apple-system,sans-serif;background:white;border:1px solid #c6d0d6;color:var(--link);padding:9px;min-height:38px;cursor:pointer;white-space:nowrap}.filter-fields button:hover{background:#eaf0f4}#filter-status{font-size:12.1px;color:var(--muted);margin:10px 0 0;line-height:1.5}.page li{padding:9px 0}.page ul{padding-left:20px}.post-list{list-style:none;padding:0!important}.post-list li{padding:20px 0;border-bottom:1px solid var(--line)}.post-date{font-size:13.2px;color:var(--muted)}.course{padding:23px 0;border-top:1px solid var(--line)}.course h2{font-size:25.3px;margin-bottom:15px}table{border-collapse:collapse;max-width:100%}td,th{padding:8px;border-bottom:1px solid var(--line);text-align:left}pre{overflow:auto}footer{max-width:1040px;margin:auto;padding:20px 36px 30px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:11px}.skip{position:absolute;top:-100px;left:10px;background:white;padding:10px;z-index:5}.skip:focus{top:10px}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.back-top{position:fixed;bottom:20px;right:20px;width:34px;height:34px;background:#f1f4f6;color:var(--ink);border:1px solid #c4cfd6;cursor:pointer;font-size:19.8px}.back-top:hover{background:#e2eaf0}[hidden]{display:none!important}
+@media(max-width:950px){nav{gap:15px;justify-content:flex-end}.header-inner{align-items:flex-start}.home-columns{gap:30px}.faculty-profile{gap:28px;grid-template-columns:160px 1fr}.faculty-portrait{width:160px;height:160px}}
+@media(max-width:650px){.header-inner{display:block;padding:18px 24px}nav{margin-top:14px;justify-content:flex-start;gap:12px 20px}nav .cv{border:0;padding:0}main{padding:0 24px}.faculty-profile{grid-template-columns:1fr;gap:22px;padding:28px 0}.faculty-portrait{width:120px;height:120px}.faculty-profile h1{font-size:33px}.profile-links{gap:16px}.home-columns{display:block;padding:28px 0 40px}aside{border-left:0;border-top:1px solid var(--line);padding:25px 0 0;margin-top:28px}h1{font-size:33px}.page{padding-top:28px;overflow-wrap:anywhere}.filter-fields{flex-wrap:wrap;gap:12px}.filter-fields label:first-child{flex-basis:100%}.filter-fields label:nth-child(2){flex:1}.publication-tools{padding:14px}.abstract summary{min-height:40px}.copy-email{min-height:36px}table{display:block;overflow-x:auto}footer{display:block;padding:20px 24px}footer span{display:block}.back-top{bottom:14px;right:14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Faculty reference typography: readable text, restrained heading hierarchy. */
+body{font-size:17.05px;line-height:1.65}
+.brand{font-size:23.1px}.brand span{font-size:11px}
+nav a{font-size:14.85px}
+h1,.faculty-profile h1{font-size:37.4px}
+h2{font-size:27.5px}h3{font-size:23.1px}
+.affiliation{font-size:17.05px;line-height:1.6}
+.profile-links{font-size:15.4px}.contact,.join{font-size:15.4px}
+aside h2{font-size:25.3px}.join h3{font-size:23.1px}
+.eyebrow{font-size:12.1px}.page-intro{font-size:16.5px}
+.year{font-size:26.4px}
+.publication{font-size:15.95px;line-height:1.65}
+.publication:first-line{font-size:19.8px;line-height:1.6}
+.publication a{font-size:14.3px}
+.abstract summary{font-size:13.75px}
+.abstract-content p{font-size:15.95px;line-height:1.7}
+.abstract-source{font-size:13.2px}
+.filter-fields label{font-size:13.2px}
+.filter-fields input,.filter-fields select{font-size:15.4px}
+.filter-fields button,#filter-status{font-size:13.75px}
+.copy-email{font-size:13.2px}.post-date{font-size:14.3px}
+footer{font-size:12.1px}
+@media(max-width:650px){body{font-size:16.5px}nav a{font-size:14.3px}h1,.faculty-profile h1{font-size:33px}.affiliation{font-size:16.5px}.publication,.abstract-content p{font-size:15.4px}}
+
+/* Subtle academic color accents. */
+:root{--ink:#27475b;--link:#246c78;--accent:#943b43;--line:#dbe4e4}
+body{background:#fdfcf9}
+header{background:#edf3f3;border-top-color:var(--accent);border-bottom-color:#cedbde}
+.brand{color:#284c60}nav a[aria-current]{color:var(--accent)}
+.faculty-profile h1{color:#274f64}
+.affiliation{color:#617174}
+.home-columns article>h2{color:#28676b;border-bottom:2px solid #d7e7e4;padding-bottom:10px}
+aside{border-left-color:#d3e1df}aside h2{color:#28676b}
+.join{border-top-color:#d7d6c6}.join h3{color:#87613e}
+.page h1{color:#28596b}.year{color:#943b43}
+.publication-tools{background:#eef4f3;border-color:#d4e1df;border-top:2px solid #739d99}
+.abstract summary{background:#f0f6f4;border-color:#bed2cc;color:#28676b}
+.abstract summary:hover{background:#e3efeb}
+.abstract-content{background:#f0f5f3;border-left-color:#80aaa0}
+footer{border-top-color:#d1dfdc;color:#637476}
+@media(max-width:650px){aside{border-top-color:#d3e1df}}
+
+/* Keep paragraph endings and compact labels together without fixed line breaks. */
+p,li,.contact{ text-wrap:pretty }
+h1,h2,h3,.affiliation{ text-wrap:balance }
+.email-address,.profile-links a,.abstract-source,.copy-email{white-space:nowrap}
+.home-columns>*{min-width:0}
+.contact .contact-label{margin-bottom:3px}
+@media(min-width:651px) and (max-width:850px){.home-columns{grid-template-columns:1fr}aside{border-left:0;border-top:1px solid var(--line);padding:25px 0 0;margin-top:0}}
+
+.prose-ending{white-space:nowrap}
+
+/* Compact homepage: research profile and contact, without a biography section. */
+.home-main{display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:42px;padding-top:44px;padding-bottom:55px;min-height:65vh}
+.home-main .faculty-profile{display:block;padding:0;border:0}
+.home-main .faculty-portrait{float:left;width:150px;height:150px;margin:4px 28px 18px 0}
+.home-main .faculty-profile h1{font-size:35.2px}
+.home-main .faculty-profile>div>p:not(.affiliation):not(.profile-links){clear:both;padding-top:16px;margin-bottom:18px}
+.home-main .profile-links{margin-top:15px}
+.home-contact{padding-left:25px;border-left:1px solid var(--line)}
+.home-contact .contact b{margin-top:8px;font-weight:500}
+.home-contact .join{margin-top:24px}
+@media(max-width:950px){.home-main{grid-template-columns:minmax(0,1fr) 220px;gap:26px}.home-main .faculty-portrait{width:125px;height:125px;margin-right:22px}.home-main .faculty-profile h1{font-size:31.9px}}
+@media(max-width:750px){.home-main{display:block;padding-top:30px}.home-contact{border-left:0;border-top:1px solid var(--line);padding:26px 0 0;margin-top:30px;display:grid;grid-template-columns:1fr 1fr;gap:0 28px}.home-contact>h2,.home-contact>.copy-email,.home-contact>.copy-status{grid-column:1}.home-contact>.copy-email{justify-self:start}.home-contact .contact{grid-column:1}.home-contact .join{grid-column:2;grid-row:1 / span 5;border:0;margin:0;padding:0}}
+@media(max-width:450px){.home-contact{display:block}.home-contact .join{border-top:1px solid var(--line);margin-top:24px;padding-top:22px}.home-main .faculty-portrait{width:110px;height:110px;margin-right:18px}.home-main .faculty-profile h1{font-size:29.7px}.home-main .affiliation{font-size:15.4px}}
+
+@media(max-width:450px){.home-main .faculty-portrait{float:none;display:block;margin:0 0 20px}.home-main .faculty-profile h1{font-size:31.9px}.home-main .faculty-profile>div>p:not(.affiliation):not(.profile-links){padding-top:8px}}
+
+/* Evergreen teaching resources. */
+.course-back{display:inline-block;font-size:14.3px;margin:0 0 20px}
+.course-page h1{font-size:33px;max-width:32ch;margin-bottom:30px;text-wrap:balance}
+.course-page h2{font-size:25.3px}.course-page h3{font-size:19.8px;margin-top:20px}
+.course-resources{border-top:1px solid var(--line);padding-top:25px;margin-top:30px}
+.course-page li{padding:5px 0}.lecture-table{overflow-x:auto}
+.lecture-table table{width:100%;font-size:15.4px;line-height:1.65}
+.lecture-table th{font-size:13.2px;font-weight:600;color:var(--ink);background:#edf3f3}
+.lecture-table td{vertical-align:top;padding:13px 12px}
+.lecture-table th:first-child{width:44%}.lecture-table th:nth-child(2){width:12%}
+.lecture-table td:nth-child(2) a{white-space:nowrap}.lecture-table td:last-child{font-size:14.3px}
+@media(max-width:650px){.course-page h1{font-size:28.6px}.lecture-table table{min-width:560px}}
+
+
+.next-position{display:block;margin-top:5px}
+.team-section-title{font-size:29.7px;margin-top:36px}
+
+/* Navigation without a repeated name; retain the earlier heading scale. */
+.header-inner{justify-content:center;padding-top:23px;padding-bottom:23px}
+nav{justify-content:center;gap:30px}
+nav a{font-size:17.6px}
+@media(max-width:950px){nav{gap:24px;justify-content:center}}
+@media(max-width:650px){.header-inner{display:flex}nav{margin-top:0;justify-content:center;gap:13px 22px}nav a{font-size:16.5px}}
+
+/* Slightly larger faculty portrait. */
+.home-main .faculty-portrait{width:180px;height:180px}
+@media(max-width:950px){.home-main .faculty-portrait{width:150px;height:150px}}
+@media(max-width:450px){.home-main .faculty-portrait{width:135px;height:135px}}
